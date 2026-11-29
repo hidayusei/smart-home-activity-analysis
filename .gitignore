@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+data/*
+!data/README.md
+!data/published_comparison.csv
+.env
+.env.*
+*.sqlite*
+*.pt
+*.safetensors
+*.npz
+*.pdf
+*.pptx

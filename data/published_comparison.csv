@@ -1,0 +1,5 @@
+source,target,method,role,training_seeds,macro_f1,macro_f1_sd,accuracy,weighted_f1
+Milan,Aruba,100 events,fixed,10,0.2402,0.0210,0.5452,0.4667
+Milan,Aruba,Source boundary RF (0.8),comparison,10,0.2487,0.0189,0.5896,0.5083
+Aruba,Milan,50 events,fixed,10,0.1788,0.0152,0.4957,0.4296
+Aruba,Milan,Door or 30-min gap (pad 0),comparison,10,0.2236,0.0146,0.4709,0.4159
